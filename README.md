@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/company/assets/hero.svg" alt="Agentic Company — From human intent to verified outcomes." width="100%" />
+<img src="assets/hero.svg" alt="Agentic Company — From human intent to verified outcomes." width="100%" />
 
 [EA Agentic Platform](https://github.com/EA-Agentic/platform) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing-and-collaboration)
 
@@ -24,7 +24,7 @@ Fragmented systems can obscure ownership, provenance, lifecycle and authority. O
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/company/assets/architecture.svg" alt="Agentic Company conceptual architecture" width="100%" />
+<img src="assets/architecture.svg" alt="Agentic Company conceptual architecture" width="100%" />
 
 Owns native execution and business authority; not an IdP, shared model gateway, independent training runtime, or a duplicate memory service. Current grants, scope, approval, budget, cancellation, dispatch and receipt checks remain native. A companion decision can only narrow authority.
 
