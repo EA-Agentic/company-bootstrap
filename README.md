@@ -10,6 +10,8 @@ This repository preserves the original organization setup. The application moved
 
 Run `git remote get-url origin` in your local checkout. The active application is [EA-Agentic/company](https://github.com/EA-Agentic/company). If your remote points to `company-bootstrap`, you have the historical project. Keep any local work and clone the active repository separately.
 
+<img src="assets/map.svg" alt="The bootstrap repository is an archive. EA-Agentic/company contains the public main branch and the active develop branch." width="100%" />
+
 ## Timeline
 
 <img src="assets/plan.svg" alt="14 DEC — Organization record, 15 DEC — Transfer verified, 16 DEC — Canonical name confirmed" width="100%" />
@@ -26,4 +28,4 @@ See [the integration record](https://github.com/EA-Agentic/company/blob/develop/
 
 [EA Agentic](https://github.com/EA-Agentic) · [Canonical roadmap](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md) · [Previous detailed README](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/company/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/company).
+Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/company).
