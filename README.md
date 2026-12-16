@@ -24,6 +24,8 @@ The native Company owns work and Agent identity, grants, budget, approvals, canc
 - [Capability inventory](https://github.com/EA-Agentic/company/blob/develop/docs/FEATURES.md)
 - [Native architecture](https://github.com/EA-Agentic/company/blob/develop/docs/ARCHITECTURE.md)
 - [Ecosystem roadmap](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/README.md)
+- [Architecture atlas and target boundaries](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/branding/ATLAS.md)
+- [Public readiness of the active alpha](https://github.com/EA-Agentic/company/blob/develop/docs/PUBLIC_READINESS.md)
 - [Transfer history](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_RECORD.md)
 
 ## Provenance
@@ -32,4 +34,4 @@ Original bootstrap materials remain in Git history, including the [original publ
 
 ---
 
-Canonical documentation source: [f153f3da1db7](https://github.com/EA-Agentic/company/tree/f153f3da1db71797e6837d118899dcd8e4087f3d/docs/plan/ecosystem/readmes/company).
+Canonical documentation source: [451bb4567b18](https://github.com/EA-Agentic/company/tree/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/company).
